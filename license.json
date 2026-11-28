@@ -536,12 +536,12 @@
     "createdAt": "2026-11-28T00:06:23.760Z",
     "creator": "robica_sefu",
     "expiresAt": "2026-11-29T00:06:23.760Z",
-    "hwid": "216a9",
+    "hwid": null,
     "id": "ROBRUN-9949652403",
     "password": "ERICANDREI47",
     "paused": false,
     "spoofer": false,
-    "used": true,
+    "used": false,
     "user": "trixy090_89528",
     "username": "ERIC"
   }
