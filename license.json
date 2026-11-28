@@ -456,7 +456,7 @@
     "id": "ROBRUN-7119043527",
     "password": "sefu",
     "paused": false,
-    "spoofer": false,
+    "spoofer": true,
     "used": true,
     "user": "82345324",
     "username": "Cosmin"
