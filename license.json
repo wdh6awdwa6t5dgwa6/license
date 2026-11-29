@@ -223,6 +223,20 @@
     "user": ".zen.cooked.af",
     "username": "Grecu"
   },
+  "ROBRUN-2097965579": {
+    "blacklist": false,
+    "createdAt": "2026-11-29T21:36:16.788Z",
+    "creator": "82345324",
+    "expiresAt": "2026-12-29T21:36:16.788Z",
+    "hwid": null,
+    "id": "ROBRUN-2097965579",
+    "password": "",
+    "paused": false,
+    "spoofer": false,
+    "used": false,
+    "user": "",
+    "username": ""
+  },
   "ROBRUN-2255953102": {
     "blacklist": false,
     "createdAt": "2026-11-29T21:35:16.406Z",
