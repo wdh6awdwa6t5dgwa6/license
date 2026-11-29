@@ -190,7 +190,7 @@
     "id": "ROBRUN-1942105221",
     "password": "AlinMatei5678",
     "paused": false,
-    "spoofer": false,
+    "spoofer": true,
     "used": true,
     "user": "mrr3.",
     "username": "Matei"
