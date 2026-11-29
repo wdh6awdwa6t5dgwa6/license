@@ -55,6 +55,20 @@
     "user": ".zen.cooked.af",
     "username": "Bunny"
   },
+  "ROBRUN-0665695157": {
+    "blacklist": false,
+    "createdAt": "2026-11-29T14:58:32.620Z",
+    "creator": "82345324",
+    "expiresAt": "2026-12-06T14:58:32.620Z",
+    "hwid": null,
+    "id": "ROBRUN-0665695157",
+    "password": "",
+    "paused": false,
+    "spoofer": false,
+    "used": false,
+    "user": "",
+    "username": ""
+  },
   "ROBRUN-0679526654": {
     "blacklist": false,
     "createdAt": "2026-11-22T20:01:52.335Z",
