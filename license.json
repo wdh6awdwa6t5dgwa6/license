@@ -508,14 +508,14 @@
     "createdAt": "2026-11-29T15:17:15.166Z",
     "creator": "robica_sefu",
     "expiresAt": "2026-11-30T15:17:15.166Z",
-    "hwid": null,
+    "hwid": "1B3552EF56E3CEB0640D0A7A86C95030",
     "id": "ROBRUN-6324924772",
-    "password": "",
+    "password": "Taranu23",
     "paused": false,
     "spoofer": false,
-    "used": false,
-    "user": "",
-    "username": ""
+    "used": true,
+    "user": "nasuuul",
+    "username": "Nasu"
   },
   "ROBRUN-6505675297": {
     "blacklist": false,
