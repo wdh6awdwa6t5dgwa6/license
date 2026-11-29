@@ -13,6 +13,20 @@
     "user": "orez22",
     "username": "Renato"
   },
+  "ROBRUN-0370000176": {
+    "blacklist": false,
+    "createdAt": "2026-11-29T22:06:58.887Z",
+    "creator": "82345324",
+    "expiresAt": "2026-12-30T22:06:58.887Z",
+    "hwid": null,
+    "id": "ROBRUN-0370000176",
+    "password": "",
+    "paused": false,
+    "spoofer": false,
+    "used": false,
+    "user": "",
+    "username": ""
+  },
   "ROBRUN-0457010037": {
     "blacklist": false,
     "createdAt": "2026-11-28T00:51:55.277Z",
