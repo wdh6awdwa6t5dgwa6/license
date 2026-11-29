@@ -433,6 +433,20 @@
     "user": "",
     "username": ""
   },
+  "ROBRUN-4702076442": {
+    "blacklist": false,
+    "createdAt": "2026-11-29T19:52:00.096Z",
+    "creator": "82345324",
+    "expiresAt": "2026-12-01T19:52:00.096Z",
+    "hwid": null,
+    "id": "ROBRUN-4702076442",
+    "password": "",
+    "paused": false,
+    "spoofer": false,
+    "used": false,
+    "user": "",
+    "username": ""
+  },
   "ROBRUN-4910440466": {
     "blacklist": false,
     "createdAt": "2026-11-27T22:36:09.226Z",
