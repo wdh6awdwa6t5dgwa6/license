@@ -601,6 +601,20 @@
     "user": "iovaboss",
     "username": "iovaboss"
   },
+  "ROBRUN-8197200270": {
+    "blacklist": false,
+    "createdAt": "2026-11-29T14:29:42.585Z",
+    "creator": "82345324",
+    "expiresAt": "2026-11-30T14:29:42.585Z",
+    "hwid": null,
+    "id": "ROBRUN-8197200270",
+    "password": "",
+    "paused": false,
+    "spoofer": false,
+    "used": false,
+    "user": "",
+    "username": ""
+  },
   "ROBRUN-8245323939": {
     "blacklist": false,
     "createdAt": "2026-11-27T23:09:19.084Z",
