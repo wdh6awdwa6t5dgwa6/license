@@ -713,6 +713,20 @@
     "user": "",
     "username": ""
   },
+  "ROBRUN-8969058930": {
+    "blacklist": false,
+    "createdAt": "2026-11-29T15:11:59.743Z",
+    "creator": "82345324",
+    "expiresAt": "2026-12-30T15:11:59.743Z",
+    "hwid": null,
+    "id": "ROBRUN-8969058930",
+    "password": "",
+    "paused": false,
+    "spoofer": false,
+    "used": false,
+    "user": "",
+    "username": ""
+  },
   "ROBRUN-9028114406": {
     "blacklist": false,
     "createdAt": "2026-11-24T19:19:16.329Z",
