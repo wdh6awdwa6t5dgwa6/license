@@ -204,7 +204,7 @@
     "id": "ROBRUN-1894020694",
     "password": "12345razvanN.",
     "paused": false,
-    "spoofer": false,
+    "spoofer": true,
     "used": true,
     "user": "razwan4",
     "username": "razvan2"
