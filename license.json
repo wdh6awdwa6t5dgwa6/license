@@ -755,20 +755,6 @@
     "user": "dragos2981",
     "username": "dragos2981"
   },
-  "ROBRUN-7398688060": {
-    "blacklist": false,
-    "createdAt": "2026-11-30T18:21:48.366Z",
-    "creator": "robica_sefu",
-    "expiresAt": "2026-12-01T18:21:48.366Z",
-    "hwid": null,
-    "id": "ROBRUN-7398688060",
-    "password": "",
-    "paused": false,
-    "spoofer": false,
-    "used": false,
-    "user": "",
-    "username": ""
-  },
   "ROBRUN-7673604721": {
     "blacklist": false,
     "createdAt": "2026-11-29T22:39:27.653Z",
