@@ -378,7 +378,7 @@
     "username": "chris"
   },
   "ROBRUN-3888765537": {
-    "blacklist": false,
+    "blacklist": true,
     "createdAt": "2026-11-29T12:29:24.696Z",
     "creator": "robica_sefu",
     "expiresAt": "2092-09-14T12:29:24.696Z",
