@@ -606,14 +606,14 @@
     "createdAt": "2026-11-30T14:07:14.526Z",
     "creator": "82345324",
     "expiresAt": "2026-12-01T14:07:14.526Z",
-    "hwid": null,
+    "hwid": "397985E11E2474B7FC3FE855944A4A84",
     "id": "ROBRUN-5816653346",
-    "password": "",
+    "password": "Alexandru17",
     "paused": false,
     "spoofer": false,
-    "used": false,
-    "user": "",
-    "username": ""
+    "used": true,
+    "user": "alex_i_79054",
+    "username": "Alexutzu"
   },
   "ROBRUN-5949355450": {
     "blacklist": false,
