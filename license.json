@@ -909,6 +909,20 @@
     "user": "cryron",
     "username": "CryRon"
   },
+  "ROBRUN-9434456156": {
+    "blacklist": false,
+    "createdAt": "2026-11-30T16:25:00.397Z",
+    "creator": "82345324",
+    "expiresAt": "2026-12-30T16:25:00.397Z",
+    "hwid": null,
+    "id": "ROBRUN-9434456156",
+    "password": "",
+    "paused": false,
+    "spoofer": false,
+    "used": false,
+    "user": "",
+    "username": ""
+  },
   "ROBRUN-9487417050": {
     "blacklist": false,
     "createdAt": "2026-11-30T14:10:15.123Z",
