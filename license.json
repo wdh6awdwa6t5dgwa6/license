@@ -848,7 +848,7 @@
     "id": "ROBRUN-8262200106",
     "password": "ECLER2010",
     "paused": false,
-    "spoofer": false,
+    "spoofer": true,
     "used": true,
     "user": "ECLER",
     "username": "ECLER"
