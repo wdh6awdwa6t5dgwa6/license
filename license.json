@@ -179,6 +179,21 @@
     "user": "smar2.",
     "username": "vlad.wxk"
   },
+  "ROBRUN-1165358060": {
+    "blacklist": false,
+    "createdAt": "2026-11-30T19:47:39.734Z",
+    "creator": "yutienergie",
+    "expiresAt": "2026-12-01T19:47:39.734Z",
+    "freeze": false,
+    "hwid": null,
+    "id": "ROBRUN-1165358060",
+    "password": "",
+    "paused": false,
+    "spoofer": false,
+    "used": false,
+    "user": "",
+    "username": ""
+  },
   "ROBRUN-1198238498": {
     "blacklist": false,
     "createdAt": "2026-11-30T00:51:25.375Z",
