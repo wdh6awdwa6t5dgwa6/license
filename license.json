@@ -391,6 +391,20 @@
     "user": "chris",
     "username": "chris"
   },
+  "ROBRUN-3596924967": {
+    "blacklist": false,
+    "createdAt": "2026-11-30T19:36:58.250Z",
+    "creator": "82345324",
+    "expiresAt": "2026-12-01T19:36:58.250Z",
+    "hwid": null,
+    "id": "ROBRUN-3596924967",
+    "password": "",
+    "paused": false,
+    "spoofer": false,
+    "used": false,
+    "user": "",
+    "username": ""
+  },
   "ROBRUN-3888765537": {
     "blacklist": false,
     "createdAt": "2026-11-29T12:29:24.696Z",
