@@ -764,6 +764,21 @@
     "user": "nasuuul",
     "username": "Nasu"
   },
+  "ROBRUN-6329633427": {
+    "blacklist": false,
+    "createdAt": "2026-11-30T20:03:46.572Z",
+    "creator": "yutienergie",
+    "expiresAt": "2026-12-01T20:03:46.572Z",
+    "freeze": false,
+    "hwid": null,
+    "id": "ROBRUN-6329633427",
+    "password": "",
+    "paused": false,
+    "spoofer": false,
+    "used": false,
+    "user": "",
+    "username": ""
+  },
   "ROBRUN-6505675297": {
     "blacklist": false,
     "createdAt": "2026-11-28T00:07:41.738Z",
