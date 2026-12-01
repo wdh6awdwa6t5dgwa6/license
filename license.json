@@ -704,6 +704,21 @@
     "user": "",
     "username": ""
   },
+  "ROBRUN-5740176903": {
+    "blacklist": false,
+    "createdAt": "2026-12-01T12:55:27.115Z",
+    "creator": "yutienergie",
+    "expiresAt": "2026-12-02T12:55:27.115Z",
+    "freeze": false,
+    "hwid": null,
+    "id": "ROBRUN-5740176903",
+    "password": "",
+    "paused": false,
+    "spoofer": false,
+    "used": false,
+    "user": "",
+    "username": ""
+  },
   "ROBRUN-5746069817": {
     "blacklist": false,
     "createdAt": "2026-11-28T00:03:32.093Z",
