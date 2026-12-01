@@ -234,7 +234,7 @@
     "id": "ROBRUN-1246166295",
     "password": "bratuxq",
     "paused": false,
-    "spoofer": false,
+    "spoofer": true,
     "used": true,
     "user": "bratuxq",
     "username": "bratuxq"
