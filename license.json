@@ -1064,6 +1064,21 @@
     "user": "",
     "username": ""
   },
+  "ROBRUN-8732150569": {
+    "blacklist": false,
+    "createdAt": "2026-12-01T13:28:33.891Z",
+    "creator": "robica_sefu",
+    "expiresAt": "2026-12-08T13:28:33.891Z",
+    "freeze": false,
+    "hwid": null,
+    "id": "ROBRUN-8732150569",
+    "password": "",
+    "paused": false,
+    "spoofer": false,
+    "used": false,
+    "user": "",
+    "username": ""
+  },
   "ROBRUN-8950752196": {
     "blacklist": false,
     "createdAt": "2026-11-30T19:29:53.048Z",
