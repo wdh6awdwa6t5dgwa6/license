@@ -989,21 +989,6 @@
     "user": "iovaboss",
     "username": "iovaboss"
   },
-  "ROBRUN-8132245081": {
-    "blacklist": false,
-    "createdAt": "2026-12-01T13:44:39.869Z",
-    "creator": "yutienergie",
-    "expiresAt": "2027-01-01T13:44:39.869Z",
-    "freeze": false,
-    "hwid": null,
-    "id": "ROBRUN-8132245081",
-    "password": "",
-    "paused": false,
-    "spoofer": false,
-    "used": false,
-    "user": "",
-    "username": ""
-  },
   "ROBRUN-8197200270": {
     "blacklist": false,
     "createdAt": "2026-11-29T14:29:42.585Z",
