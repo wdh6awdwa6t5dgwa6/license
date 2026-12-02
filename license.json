@@ -684,7 +684,7 @@
     "id": "ROBRUN-5564269616",
     "password": "nasu1234",
     "paused": false,
-    "spoofer": false,
+    "spoofer": true,
     "used": true,
     "user": "nasuuul",
     "username": "Nasicu"
