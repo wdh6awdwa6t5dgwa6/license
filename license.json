@@ -270,7 +270,7 @@
     "username": "razvan2"
   },
   "ROBRUN-1942105221": {
-    "blacklist": false,
+    "blacklist": true,
     "createdAt": "2026-11-29T15:45:25.515Z",
     "creator": "robica_sefu",
     "expiresAt": "2026-12-08T15:45:25.515Z",
