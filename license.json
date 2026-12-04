@@ -239,6 +239,21 @@
     "user": "bratuxq",
     "username": "bratuxq"
   },
+  "ROBRUN-1517763246": {
+    "blacklist": false,
+    "createdAt": "2026-12-04T20:34:19.530Z",
+    "creator": "davidddxzsx",
+    "expiresAt": "2026-12-05T20:34:19.530Z",
+    "freeze": false,
+    "hwid": null,
+    "id": "ROBRUN-1517763246",
+    "password": "",
+    "paused": false,
+    "spoofer": false,
+    "used": false,
+    "user": "",
+    "username": ""
+  },
   "ROBRUN-1793537189": {
     "blacklist": false,
     "createdAt": "2026-11-26T17:23:18.849Z",
