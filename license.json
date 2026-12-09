@@ -894,7 +894,7 @@
     "id": "ROBRUN-6712042833",
     "password": "112233",
     "paused": false,
-    "spoofer": false,
+    "spoofer": true,
     "used": true,
     "user": "mrkonne",
     "username": "mrkonne"
