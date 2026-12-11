@@ -914,21 +914,6 @@
     "user": "mrkonne",
     "username": "mrkonne"
   },
-  "ROBRUN-6782342901": {
-    "blacklist": false,
-    "createdAt": "2026-12-11T21:29:01.096Z",
-    "creator": "robica_sefu",
-    "expiresAt": "2026-12-12T21:29:01.096Z",
-    "freeze": false,
-    "hwid": "4AA7E857671FDC82C9472518817C1CA6",
-    "id": "ROBRUN-6782342901",
-    "password": "Gaozpansat69",
-    "paused": false,
-    "spoofer": false,
-    "used": true,
-    "user": "alecsr0",
-    "username": "alecsr0"
-  },
   "ROBRUN-6825844188": {
     "blacklist": false,
     "createdAt": "2026-11-27T22:48:53.654Z",
