@@ -254,6 +254,21 @@
     "user": "s1lv1u",
     "username": "-gs-"
   },
+  "ROBRUN-1761057695": {
+    "blacklist": false,
+    "createdAt": "2026-12-18T12:23:56.424Z",
+    "creator": "robica_sefu",
+    "expiresAt": "2026-12-25T12:23:56.424Z",
+    "freeze": false,
+    "hwid": null,
+    "id": "ROBRUN-1761057695",
+    "password": "",
+    "paused": false,
+    "spoofer": false,
+    "used": false,
+    "user": "",
+    "username": ""
+  },
   "ROBRUN-1793537189": {
     "blacklist": false,
     "createdAt": "2026-11-26T17:23:18.849Z",
